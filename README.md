@@ -1,18 +1,18 @@
-# 🎨 COLOR WORLD - KIDS EDITION
+# COLOR WORLD - KIDS EDITION
 
 **Color World** is an educational Java Swing game suite designed for primary school students and preschoolers. The project aims to teach color recognition, enhance visual memory, and improve hand-eye coordination through interactive gameplay.
 
-## 🎮 Game Modes
+## Game Modes
 
 The application features three distinct mini-games, accessible via a main menu:
 
-### 1. 🧠 Memory Game (Color Sequence)
+### 1. Memory Game (Color Sequence)
 
 * **Objective:** Watch the sequence of lighting colors and listen to the sounds, then repeat the pattern exactly.
 * **Mechanics:** The sequence gets longer and faster with every level.
 * **Scoring:** +10 Points for every completed level.
 
-### 2. ⚡ Catch Game (Reflexes)
+### 2. Catch Game (Reflexes)
 
 * **Objective:** Move the paddle (Box) using the mouse to catch falling balls that match the **Target Color**.
 * **Mechanics:**
@@ -23,7 +23,7 @@ The application features three distinct mini-games, accessible via a main menu:
 
 * **Stats:** Tracks High Score and remaining Lives.
 
-### 3. 🃏 Matching Game (Card Memory)
+### 3. Matching Game (Card Memory)
 
 * **Objective:** Flip cards to find matching color pairs in the shortest time possible.
 * **Difficulty Levels:**
@@ -36,7 +36,7 @@ The application features three distinct mini-games, accessible via a main menu:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * **Language:** Java (JDK 8+)
 * **GUI Framework:** Java Swing & AWT
@@ -46,7 +46,7 @@ The application features three distinct mini-games, accessible via a main menu:
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 * **💾 Database Persistence:** Uses a centralized `DataBaseManager` to automatically save and retrieve scores using SQLite. Data persists even after the application is closed.
 * **🎨 Custom UI Components:** Features custom-painted `JButton` components with rounded edges ("bubble" effect) and anti-aliasing for a child-friendly aesthetic.
@@ -55,7 +55,7 @@ The application features three distinct mini-games, accessible via a main menu:
 
 ---
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 To run this project locally, follow these steps:
 
@@ -80,7 +80,7 @@ Open the project in your preferred Java IDE (IntelliJ, Eclipse, etc.).
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 * `ColorGame.java`: Main entry point. Initializes the GUI safely.
 * `GameCenter.java`: The main JFrame that manages navigation between the Menu and Game panels using `CardLayout`.
@@ -92,11 +92,11 @@ Open the project in your preferred Java IDE (IntelliJ, Eclipse, etc.).
 
 ---
 
-## 🔮 Future Improvements
+## Future Improvements
 
-* 🌍 **Online Leaderboard:** Global ranking system to compete with other students.
-* ✨ **Visual Effects:** Particle effects and advanced animations.
-* 🏆 **Achievements:** Badge system for reaching specific milestones.
+*  **Online Leaderboard:** Global ranking system to compete with other students.
+*  **Visual Effects:** Particle effects and advanced animations.
+*  **Achievements:** Badge system for reaching specific milestones.
 
 ---
 
