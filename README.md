@@ -48,10 +48,10 @@ The application features three distinct mini-games, accessible via a main menu:
 
 ## Key Features
 
-* **💾 Database Persistence:** Uses a centralized `DataBaseManager` to automatically save and retrieve scores using SQLite. Data persists even after the application is closed.
-* **🎨 Custom UI Components:** Features custom-painted `JButton` components with rounded edges ("bubble" effect) and anti-aliasing for a child-friendly aesthetic.
-* **🔊 Robust Audio System:** Implements a `SoundPlayer` that utilizes `getResourceAsStream`, ensuring audio files play correctly even when the project is exported as a JAR file.
-* **🛡️ Thread Safety:** The application initializes on the Event Dispatch Thread (EDT) using `SwingUtilities.invokeLater` to prevent freezing and UI artifacts.
+* ** Database Persistence:** Uses a centralized `DataBaseManager` to automatically save and retrieve scores using SQLite. Data persists even after the application is closed.
+* ** Custom UI Components:** Features custom-painted `JButton` components with rounded edges ("bubble" effect) and anti-aliasing for a child-friendly aesthetic.
+* ** Robust Audio System:** Implements a `SoundPlayer` that utilizes `getResourceAsStream`, ensuring audio files play correctly even when the project is exported as a JAR file.
+* ** Thread Safety:** The application initializes on the Event Dispatch Thread (EDT) using `SwingUtilities.invokeLater` to prevent freezing and UI artifacts.
 
 ---
 
@@ -100,7 +100,7 @@ Open the project in your preferred Java IDE (IntelliJ, Eclipse, etc.).
 
 ---
 
-## 👥 Team
+##  Team
 
 * **Fatma Sena ŞEN**
 * **Rukiye Naz YAZGAN**
